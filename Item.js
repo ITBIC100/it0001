@@ -43,7 +43,7 @@ window.DATA_ITEMS = [
     { barcode: "2A10", itemNo: "155-B01-5003", description: "MM 50 P Box Mesh 80 @ 12 Kg",          pt: "2" },
     { barcode: "2A11", itemNo: "155-B01-5004", description: "MM 500 T Box @ 12 Kg",                 pt: "2" },
     { barcode: "2B01", itemNo: "155-B02-1001", description: "MM R1000 Box @ 7.2 Kg",                pt: "2" },
-    { barcode: "2B01", itemNo: "155-B02-2001", description: "MM R2000 Box @ 9.6 Kg",                pt: "2" },
+    { barcode: "2B06", itemNo: "155-B02-2001", description: "MM R2000 Box @ 9.6 Kg",                pt: "2" },
     { barcode: "2B02", itemNo: "155-B02-5001", description: "MM R500 Box @ 7.68 Kg",                pt: "2" },
     { barcode: "2B04", itemNo: "155-B02-5003", description: "MM R5000 Box @ 8.8 Kg",                pt: "2" },
     { barcode: "2B05", itemNo: "155-B02-5004", description: "MM R5000 Box @ 7.2 Kg",                pt: "2" }
